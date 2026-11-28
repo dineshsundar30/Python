@@ -94,3 +94,4 @@ uv sync --> will remove or add dependency based on toml file
 | 11   | `rm -rf .venv`                       | Remove virtual environment in Linux/macOS            |
 | 12   | `rmdir /s .venv`                     | Remove virtual environment in Windows                |
 | 13   | uv run pytest --version              | to know version                                      |
+| 14   | uv pip list                          | to know the installed packages                       |
