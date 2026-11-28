@@ -93,4 +93,4 @@ uv sync --> will remove or add dependency based on toml file
 | 10   | `uv pip install -r requirements.txt` | Install packages from requirements file              |
 | 11   | `rm -rf .venv`                       | Remove virtual environment in Linux/macOS            |
 | 12   | `rmdir /s .venv`                     | Remove virtual environment in Windows                |
-
+| 13   | uv run pytest --version              | to know version                                      |
