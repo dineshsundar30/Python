@@ -26,6 +26,12 @@ print(name.replace("d", "a")
 print(name.isalpha())
 print(name.isdigit())
 
+text = "   hello world   "
+
+print(f"'{text.strip()}'")   # Output: 'hello world'
+print(f"'{text.lstrip()}'")  # Output: 'hello world   '
+print(f"'{text.rstrip()}'")  # Output: '   hello world'
+      
 function - we can call directly 
 methon we need to invoking method using . opperater
 
