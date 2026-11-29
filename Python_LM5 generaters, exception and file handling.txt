@@ -136,7 +136,7 @@ with open(filename, "w") as file:
     file.writelines(lines)
 
 
-----
+--------------------------------------------------------
 
 file =open("test.txt")
 
@@ -149,6 +149,16 @@ line = file.readline()
 while line!="":
     print(line)
     line=file.readline()
+
+_______________________________________________________________________
+with open("sample.txt","r") as f:
+    lines= f.readlines()
+    reversed(lines)
+    print(lines)
+    
+    with open("sample.txt","a") as f:
+        for line in lines:
+            f.write(line)
 
 
 # =================================================================
