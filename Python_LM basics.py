@@ -145,3 +145,25 @@ print("*" * 50)
 masala_spices = ("cardamom", "cloves", "cinnamon")
 
 print(f"Is cinnamon in masala spices ? : {'cinnamon' in masala_spices}")
+
+
+# 1. List
+nums = [1, 2, 3]
+print(2 in nums)          # True
+
+# 2. Tuple
+colors = ("red", "blue")
+print("green" not in colors) # True
+
+# 3. String (checks substring)
+text = "python"
+print("py" in text)       # True
+
+# 4. Set (fastest lookup)
+ids = {101, 102, 103}
+print(102 in ids)         # True
+
+# 5. Dictionary (checks keys by default)
+data = {"a": 1, "b": 2}
+print("a" in data)        # True
+print(1 in data.values()) # True (to check values)
