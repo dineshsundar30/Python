@@ -156,7 +156,7 @@ with open("sample.txt","r") as f:
     reversed(lines)
     print(lines)
     
-    with open("sample.txt","a") as f:
+    with open("sample.txt","w") as f:
         for line in lines:
             f.write(line)
 
